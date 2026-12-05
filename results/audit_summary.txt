@@ -1,0 +1,108 @@
+DARAZ 11.11 AUDIT - 2026-12-05 23:59 PKT
+
+DATA CHECKS (audit_checks.csv has every check)
+  FLAG sweep finished cleanly: 55 of 249 - run 17 interrupted (0 bands ok); run 43 blocked (264 bands ok); run 44 blocked (0 bands ok); run 45 blocked (0 bands ok); run 69 partial (298 bands ok); run 80 blocked (0 bands ok); run 86 blocked (161 bands ok); run 85 blocked (35 bands ok); run 90 blocked (277 bands ok); run 87 blocked (16 bands o
+  FLAG gap over 9 h: 10 of 203 - 15 h before run 2 (after 2026-10-17); 11 h before run 5 (after 2026-10-19); 21 h before run 7 (after 2026-10-19); 16 h before run 9 (after 2026-10-20); 17 h before run 11 (after 2026-10-21); 11 h before run 138 (after 2026-11-15); 9 h before run 152 (after 2026-11-17); 10 h before run 158 (after 202
+  FLAG sweeps at the same time: 17 of 249 - 17 overlapping pairs, 7 of them ended blocked/partial: 79 (pc, ok) + 80 (phone, blocked); 86 (phone, blocked) + 85 (pc, blocked); 90 (phone, blocked) + 87 (pc, blocked); 91 (pc, blocked) + 92 (phone, stepped aside); 134 (pc, blocked) + 137 (phone, stepped aside); 151 (phone, stepped aside) + 145 (pc
+  FLAG variant switches: 991 of 27,037
+  (checks not listed found nothing)
+
+CAMPAIGN BADGE - first day seen per category
+  face-mask-&-packs          2026-11-03  (13% of listings that day)
+  mens-sneakers              2026-11-03  (21% of listings that day)
+  oil-ghee                   2026-11-03  (12% of listings that day)
+  refrigerators              2026-11-03  (9% of listings that day)
+  small-kitchen-appliances   2026-11-03  (9% of listings that day)
+  smart-watches              2026-11-03  (19% of listings that day)
+  smartphones                2026-11-03  (17% of listings that day)
+  traditional-laptops        2026-11-03  (11% of listings that day)
+  wireless-earbuds           2026-11-03  (13% of listings that day)
+  womens-lawn                2026-11-03  (6% of listings that day)
+
+PRODUCTS BY TIER / PARTICIPANT
+  face-mask-&-packs          T1: 166 in / 761 out / 1 ?   T2: 6 in / 54 out / 0 ?   T3: 6 in / 29 out / 1 ?
+  mens-sneakers              T1: 187 in / 378 out / 0 ?   T2: 106 in / 411 out / 0 ?   T3: 57 in / 238 out / 34 ?
+  oil-ghee                   T1: 53 in / 300 out / 0 ?   T2: 152 in / 617 out / 0 ?   T3: 36 in / 664 out / 3 ?
+  refrigerators              T1: 109 in / 783 out / 0 ?   T2: 2 in / 16 out / 0 ?   T3: 0 in / 21 out / 0 ?
+  small-kitchen-appliances   T1: 2 in / 6 out / 0 ?   T2: 73 in / 918 out / 0 ?   T3: 113 in / 786 out / 33 ?
+  smart-watches              T1: 66 in / 158 out / 0 ?   T2: 210 in / 585 out / 1 ?   T3: 156 in / 448 out / 30 ?
+  smartphones                T1: 245 in / 723 out / 3 ?   T2: 20 in / 218 out / 0 ?   T3: 34 in / 97 out / 4 ?
+  traditional-laptops        T1: 92 in / 566 out / 0 ?   T2: 1 in / 4 out / 0 ?   T3: 0 in / 1 out / 0 ?
+  wireless-earbuds           T1: 15 in / 62 out / 0 ?   T2: 71 in / 745 out / 0 ?   T3: 182 in / 502 out / 51 ?
+  womens-lawn                T1: 48 in / 202 out / 0 ?   T2: 26 in / 712 out / 0 ?   T3: 114 in / 576 out / 67 ?
+
+VERDICTS (tier 1+2)
+  participant=no       no real change                     4,442
+  participant=no       discount label, price unchanged    2,706
+  participant=no       not enough readings                760
+  participant=no       real discount                      156
+  participant=no       level shift, no real cut           126
+  participant=no       real cut vs new level              28
+  participant=no       pre-sale rise, no cut              1
+  participant=unclear  not enough readings                5
+  participant=yes      real discount                      692
+  participant=yes      discount label, price unchanged    570
+  participant=yes      not enough readings                165
+  participant=yes      no real change                     153
+  participant=yes      pre-sale rise, no cut              45
+  participant=yes      level shift, no real cut           20
+  participant=yes      real cut vs new level              5
+
+PARTICIPANTS (in) vs OTHERS (out), tiers 1+2: share rising >= 10%, share cut >= 5%,
+trimmed mean change, and in-minus-out of that mean with its 95% range
+  face-mask-&-packs          build_vs_before  rise +7.0% vs +3.0%  cut +14.0% vs +3.1%  mean +0.1% vs +0.1% (n 172/812)  diff +0.0% [-1.1%, +0.9%]
+  face-mask-&-packs          peak_vs_before   rise +3.1% vs +3.5%  cut +54.7% vs +3.3%  mean -5.8% vs +0.1% (n 161/777)  diff -5.9% [-7.1%, -4.9%]
+  face-mask-&-packs          after_vs_before  rise +2.4% vs +4.5%  cut +51.2% vs +3.4%  mean -5.7% vs +0.2% (n 164/775)  diff -5.9% [-6.9%, -4.9%]
+  face-mask-&-packs          peak_vs_after    rise +0.6% vs +0.1%  cut +1.9% vs +1.3%  mean +0.0% vs +0.0% (n 157/769)  diff +0.0% [-0.0%, +0.0%]
+  mens-sneakers              build_vs_before  rise +1.7% vs +1.1%  cut +1.4% vs +0.4%  mean +0.0% vs +0.0% (n 292/787)  diff +0.0% [-0.0%, +0.0%]
+  mens-sneakers              peak_vs_before   rise +0.4% vs +1.3%  cut +54.1% vs +0.7%  mean -5.4% vs +0.0% (n 257/702)  diff -5.4% [-6.3%, -4.7%]
+  mens-sneakers              after_vs_before  rise +0.4% vs +1.4%  cut +57.0% vs +1.0%  mean -6.1% vs +0.0% (n 258/693)  diff -6.1% [-7.2%, -5.3%]
+  mens-sneakers              peak_vs_after    rise +4.4% vs +0.1%  cut +0.0% vs +0.1%  mean +0.0% vs +0.0% (n 248/686)  diff +0.0% [+0.0%, +0.4%]
+  oil-ghee                   build_vs_before  rise +1.5% vs +0.5%  cut +17.1% vs +2.5%  mean -0.8% vs +0.0% (n 205/917)  diff -0.8% [-1.5%, -0.1%]
+  oil-ghee                   peak_vs_before   rise +0.0% vs +0.8%  cut +57.4% vs +2.8%  mean -7.4% vs +0.0% (n 202/895)  diff -7.4% [-8.3%, -6.4%]
+  oil-ghee                   after_vs_before  rise +0.0% vs +1.6%  cut +58.2% vs +2.8%  mean -6.4% vs +0.0% (n 196/902)  diff -6.4% [-7.3%, -5.6%]
+  oil-ghee                   peak_vs_after    rise +0.0% vs +0.0%  cut +13.8% vs +0.8%  mean -1.0% vs +0.0% (n 196/893)  diff -1.0% [-1.4%, -0.7%]
+  refrigerators              build_vs_before  rise +4.5% vs +1.3%  cut +2.7% vs +0.4%  mean +0.1% vs +0.0% (n 111/799)  diff +0.0% [-0.2%, +0.5%]
+  refrigerators              peak_vs_before   rise +0.0% vs +1.3%  cut +44.0% vs +1.2%  mean -4.5% vs +0.1% (n 109/747)  diff -4.6% [-5.4%, -3.8%]
+  refrigerators              after_vs_before  rise +0.0% vs +1.4%  cut +44.4% vs +1.4%  mean -4.5% vs +0.1% (n 108/740)  diff -4.6% [-5.5%, -3.8%]
+  refrigerators              peak_vs_after    rise +0.0% vs +0.0%  cut +0.0% vs +0.0%  mean +0.0% vs +0.0% (n 107/732)  diff +0.0% [-0.0%, +0.0%]
+  small-kitchen-appliances   build_vs_before  rise +2.7% vs +1.4%  cut +8.0% vs +0.8%  mean +0.2% vs +0.0% (n 75/924)  diff +0.2% [-0.6%, +1.2%]
+  small-kitchen-appliances   peak_vs_before   rise +0.0% vs +2.1%  cut +79.2% vs +1.0%  mean -8.5% vs +0.0% (n 72/885)  diff -8.5% [-9.9%, -7.3%]
+  small-kitchen-appliances   after_vs_before  rise +0.0% vs +3.1%  cut +70.3% vs +1.0%  mean -7.4% vs +0.0% (n 74/881)  diff -7.4% [-8.9%, -5.8%]
+  small-kitchen-appliances   peak_vs_after    rise +0.0% vs +0.1%  cut +9.7% vs +0.8%  mean -0.5% vs +0.0% (n 72/877)  diff -0.5% [-1.2%, -0.1%]
+  smart-watches              build_vs_before  rise +15.2% vs +2.7%  cut +8.1% vs +5.1%  mean +2.7% vs +0.1% (n 270/743)  diff +2.6% [+1.5%, +4.2%]
+  smart-watches              peak_vs_before   rise +6.2% vs +3.3%  cut +36.7% vs +6.1%  mean -4.4% vs +0.1% (n 259/610)  diff -4.6% [-5.5%, -3.5%]
+  smart-watches              after_vs_before  rise +5.2% vs +3.1%  cut +34.5% vs +6.7%  mean -4.3% vs +0.0% (n 249/639)  diff -4.3% [-5.2%, -3.4%]
+  smart-watches              peak_vs_after    rise +0.8% vs +0.2%  cut +2.0% vs +0.0%  mean +0.0% vs +0.0% (n 245/598)  diff +0.0% [-0.1%, +0.0%]
+  smartphones                build_vs_before  rise +4.6% vs +0.9%  cut +2.7% vs +0.5%  mean +0.4% vs +0.0% (n 263/940)  diff +0.4% [+0.2%, +0.8%]
+  smartphones                peak_vs_before   rise +3.3% vs +0.7%  cut +18.6% vs +0.8%  mean -2.0% vs +0.0% (n 242/858)  diff -2.0% [-2.6%, -1.4%]
+  smartphones                after_vs_before  rise +2.1% vs +0.9%  cut +21.8% vs +1.1%  mean -2.2% vs +0.1% (n 238/792)  diff -2.3% [-2.8%, -1.7%]
+  smartphones                peak_vs_after    rise +3.4% vs +0.1%  cut +3.4% vs +0.3%  mean +0.1% vs +0.0% (n 234/783)  diff +0.1% [-0.1%, +0.4%]
+  traditional-laptops        build_vs_before  rise +2.2% vs +2.5%  cut +19.4% vs +2.3%  mean -1.0% vs +0.0% (n 93/570)  diff -1.0% [-1.7%, -0.2%]
+  traditional-laptops        peak_vs_before   rise +0.0% vs +3.3%  cut +53.3% vs +2.7%  mean -5.4% vs +0.0% (n 90/516)  diff -5.5% [-7.0%, -4.2%]
+  traditional-laptops        after_vs_before  rise +1.1% vs +3.8%  cut +50.5% vs +7.5%  mean -5.2% vs -0.1% (n 91/523)  diff -5.1% [-6.5%, -3.9%]
+  traditional-laptops        peak_vs_after    rise +0.0% vs +3.7%  cut +2.3% vs +1.4%  mean -0.0% vs +0.0% (n 88/512)  diff -0.0% [-0.2%, +0.0%]
+  wireless-earbuds           build_vs_before  rise +3.5% vs +1.1%  cut +12.8% vs +1.1%  mean -0.2% vs +0.0% (n 86/807)  diff -0.2% [-1.1%, +1.2%]
+  wireless-earbuds           peak_vs_before   rise +1.2% vs +1.2%  cut +45.1% vs +1.3%  mean -4.7% vs +0.0% (n 82/756)  diff -4.7% [-5.9%, -3.4%]
+  wireless-earbuds           after_vs_before  rise +1.2% vs +1.2%  cut +43.9% vs +1.6%  mean -4.5% vs +0.0% (n 82/769)  diff -4.5% [-5.8%, -3.1%]
+  wireless-earbuds           peak_vs_after    rise +1.2% vs +0.0%  cut +6.2% vs +0.0%  mean -0.3% vs +0.0% (n 80/753)  diff -0.3% [-0.9%, +0.0%]
+  womens-lawn                build_vs_before  rise +2.7% vs +0.9%  cut +1.4% vs +1.4%  mean +0.3% vs +0.0% (n 74/914)  diff +0.3% [-0.1%, +3.5%]
+  womens-lawn                peak_vs_before   rise +0.0% vs +0.7%  cut +45.9% vs +1.7%  mean -3.8% vs +0.0% (n 61/860)  diff -3.8% [-5.0%, -2.7%]
+  womens-lawn                after_vs_before  rise +1.5% vs +1.0%  cut +38.5% vs +1.8%  mean -3.1% vs +0.0% (n 65/877)  diff -3.1% [-4.2%, -1.8%]
+  womens-lawn                peak_vs_after    rise +0.0% vs +0.1%  cut +6.9% vs +0.2%  mean -0.4% vs +0.0% (n 58/856)  diff -0.4% [-0.9%, -0.0%]
+  ALL                        build_vs_before  rise +5.3% vs +1.5%  cut +8.0% vs +1.7%  mean +0.3% vs +0.0% (n 1641/8213)  diff +0.3% [+0.1%, +0.5%]
+  ALL                        peak_vs_before   rise +2.0% vs +1.7%  cut +45.7% vs +2.1%  mean -5.0% vs +0.0% (n 1535/7606)  diff -5.0% [-5.3%, -4.7%]
+  ALL                        after_vs_before  rise +1.7% vs +2.1%  cut +45.2% vs +2.6%  mean -4.9% vs +0.0% (n 1525/7591)  diff -4.9% [-5.2%, -4.6%]
+  ALL                        peak_vs_after    rise +1.5% vs +0.3%  cut +4.1% vs +0.5%  mean -0.1% vs +0.0% (n 1485/7459)  diff -0.1% [-0.1%, -0.0%]
+
+BY PRICE TOOL AT PEAK (tier 1+2, PEAK vs BEFORE): the tool Daraz tagged the price with
+  tool                            products   mean change   cut >= 5%
+  -1                                 4,286         +0.0%       +0.1%
+  mockedSalePrice                    3,399         +0.0%       +2.0%
+  promPrice                          1,346         -6.0%      +55.9%
+  flashSale                             80         -2.9%      +28.7%
+  shopPromPrice_newProdPrice            16         -8.3%      +31.2%
+  shopPromPrice_choiceEarlyBird         15         -3.2%      +26.7%
+
+Known limits: listed prices only (vouchers/coins at checkout not seen), cheapest variant
+per listing, big categories = top 40 per band, recovery misses can mean a price move.

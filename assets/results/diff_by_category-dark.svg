@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" role="img" aria-label="Price change of Daraz 11.11 participants minus others, at the sale peak, by category" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="16" y="24" font-size="15" font-weight="600" fill="#e6edf3">Sale-peak price change, badge participants minus other listings</text>
+<text x="16" y="42" font-size="12" fill="#9198a1">vs the same listings before the sale. Bar = trimmed-mean difference, line = 95% range.</text>
+<line x1="265.7" y1="50" x2="265.7" y2="386" stroke="#3d444d" stroke-width="0.8"/>
+<text x="265.7" y="402" font-size="11" text-anchor="middle" fill="#9198a1">-10%</text>
+<line x1="341.4" y1="50" x2="341.4" y2="386" stroke="#3d444d" stroke-width="0.8"/>
+<text x="341.4" y="402" font-size="11" text-anchor="middle" fill="#9198a1">-8%</text>
+<line x1="417.1" y1="50" x2="417.1" y2="386" stroke="#3d444d" stroke-width="0.8"/>
+<text x="417.1" y="402" font-size="11" text-anchor="middle" fill="#9198a1">-6%</text>
+<line x1="492.9" y1="50" x2="492.9" y2="386" stroke="#3d444d" stroke-width="0.8"/>
+<text x="492.9" y="402" font-size="11" text-anchor="middle" fill="#9198a1">-4%</text>
+<line x1="568.6" y1="50" x2="568.6" y2="386" stroke="#3d444d" stroke-width="0.8"/>
+<text x="568.6" y="402" font-size="11" text-anchor="middle" fill="#9198a1">-2%</text>
+<line x1="644.3" y1="50" x2="644.3" y2="386" stroke="#3d444d" stroke-width="1.6"/>
+<text x="644.3" y="402" font-size="11" text-anchor="middle" fill="#9198a1">+0%</text>
+<text x="180" y="75.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">small-kitchen-appliances</text>
+<rect x="323.8" y="64.0" width="320.5" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="268.5" y1="71.0" x2="369.4" y2="71.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="75.0" font-size="11" fill="#9198a1">-8.5%</text>
+<text x="180" y="105.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">oil-ghee</text>
+<rect x="364.4" y="94.0" width="279.9" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="329.2" y1="101.0" x2="400.7" y2="101.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="105.0" font-size="11" fill="#9198a1">-7.4%</text>
+<text x="180" y="135.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">face-mask-&-packs</text>
+<rect x="419.1" y="124.0" width="225.2" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="377.3" y1="131.0" x2="459.7" y2="131.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="135.0" font-size="11" fill="#9198a1">-5.9%</text>
+<text x="180" y="165.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">traditional-laptops</text>
+<rect x="437.9" y="154.0" width="206.4" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="380.0" y1="161.0" x2="483.6" y2="161.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="165.0" font-size="11" fill="#9198a1">-5.5%</text>
+<text x="180" y="195.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">mens-sneakers</text>
+<rect x="439.0" y="184.0" width="205.3" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="405.9" y1="191.0" x2="467.1" y2="191.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="195.0" font-size="11" fill="#9198a1">-5.4%</text>
+<text x="180" y="225.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">wireless-earbuds</text>
+<rect x="465.7" y="214.0" width="178.6" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="419.4" y1="221.0" x2="517.2" y2="221.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="225.0" font-size="11" fill="#9198a1">-4.7%</text>
+<text x="180" y="255.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">refrigerators</text>
+<rect x="471.8" y="244.0" width="172.5" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="439.0" y1="251.0" x2="499.7" y2="251.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="255.0" font-size="11" fill="#9198a1">-4.6%</text>
+<text x="180" y="285.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">smart-watches</text>
+<rect x="472.0" y="274.0" width="172.3" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="435.5" y1="281.0" x2="511.9" y2="281.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="285.0" font-size="11" fill="#9198a1">-4.6%</text>
+<text x="180" y="315.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">womens-lawn</text>
+<rect x="500.5" y="304.0" width="143.8" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="454.7" y1="311.0" x2="543.6" y2="311.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="315.0" font-size="11" fill="#9198a1">-3.8%</text>
+<text x="180" y="345.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">smartphones</text>
+<rect x="567.8" y="334.0" width="76.5" height="14" fill="#58a6ff" opacity="0.85"/>
+<line x1="544.1" y1="341.0" x2="589.8" y2="341.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="345.0" font-size="11" fill="#9198a1">-2.0%</text>
+<text x="180" y="375.0" font-size="12" text-anchor="end" font-weight="600" fill="#e6edf3">ALL</text>
+<rect x="453.6" y="364.0" width="190.7" height="14" fill="#ff9b66" opacity="0.85"/>
+<line x1="442.6" y1="371.0" x2="464.5" y2="371.0" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="726" y="375.0" font-size="11" fill="#9198a1">-5.0%</text>
+</svg>

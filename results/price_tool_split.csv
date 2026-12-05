@@ -1,0 +1,7 @@
+tool,products,mean_change,share_cut_5pct
+-1,4286,0.0001,0.0012
+mockedSalePrice,3399,0.0,0.02
+promPrice,1346,-0.0605,0.5594
+flashSale,80,-0.0291,0.2875
+shopPromPrice_newProdPrice,16,-0.083,0.3125
+shopPromPrice_choiceEarlyBird,15,-0.0324,0.2667
