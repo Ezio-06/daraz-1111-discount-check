@@ -190,3 +190,19 @@ def test_tool_peak_and_renamed_labels():
     j = AD.judge(p)
     assert j["tool_peak"] == "mockedSalePrice"
     assert "(fake)" not in j["verdict"]
+
+
+def test_runs_without_raw_folder_from_the_cache(tmp_path):
+    """After the raw files are archived the audit must still run, with the same results."""
+    import shutil
+    db, raw = make_study(tmp_path, full_plan())
+    kw = dict(main_db=db, rec_db=tmp_path / "none.db", cache_db=tmp_path / "audit.db",
+              rec_dir=tmp_path / "rr", log=lambda *_: 0, now="test")
+    au1, res1, did1, text1 = AD.run(raw_dir=raw, out=tmp_path / "out1", **kw)
+    shutil.rmtree(raw)
+    au2, res2, did2, text2 = AD.run(raw_dir=raw, out=tmp_path / "out2", **kw)
+    assert [r["verdict"] for r in res1] == [r["verdict"] for r in res2]
+    assert did1 == did2
+    chk = {r["check"]: r for r in au2.results}
+    assert chk["raw file for every band"]["result"] == "PASS"
+    assert chk["prices: raw = database"]["rows_checked"] > 0 and chk["prices: raw = database"]["rows_flagged"] == 0

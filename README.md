@@ -127,7 +127,7 @@ So instead of paging, each category is cut into price bands. Small categories en
 </picture>
 
 - **Polite by design.** One request every 6 seconds. A sweep is 300 requests and takes about 30 minutes. If three requests fail in a row, the sweep stops and the next try waits 1 h, then 2 h, up to 12 h.
-- **Raw first.** Every answer is saved, compressed, before it's parsed, so any sweep can be rebuilt without downloading again. The raw files are about 2 GB and are not in this repo.
+- **Raw first.** Every answer is saved, compressed, before it's parsed, so any sweep can be rebuilt without downloading again. The raw files were about 2 GB; they are not in this repo, and the author deleted them after checking that the database matched them (every price and listing count re-read from raw equalled the database, 0 rows flagged, and the audit gives identical results when run from the database alone). The databases are kept as one 70 MB archive that is also not in this repo.
 - **The categories,** picked to test one hypothesis: *categories where shoppers can't easily check a "normal" price get more fake discounts.* Tight margins: smartphones, laptops, refrigerators. Discount-heavy: smart watches, wireless earbuds, small kitchen appliances, men's sneakers, women's lawn, face masks. Control: oil & ghee.
 
 How much of each category one sweep sees:
@@ -199,7 +199,7 @@ The test reads 2 categories × 6 bands into a separate `data_test/` folder in ab
 
 Then double-click `start_collector.bat` to run it in the background (a sweep every 6 hours), and `panel.bat` to check on it. The first sweep also finds the price bands (about 600 requests, an hour); after that a sweep is about 300 requests, 30 minutes. The collector and panel here are the version from 18 October; later changes to the author's local copy are the ones listed under [Data quality](#data-quality).
 
-To re-run the audit on your own data: `python audit_daraz.py` (reads `data/daraz.db` and `data/raw/`), then `python tools/make_results.py` to redraw the charts. Tests: `python -m pytest -q test_audit_daraz.py`.
+To re-run the audit on your own data: `python audit_daraz.py` (reads `data/daraz.db`, `data/audit.db`, and `data/raw/` if that folder exists; without it the audit uses the cache in `audit.db` that was built from the raw files and skips the one check that needs the files on disk), then `python tools/make_results.py` to redraw the charts. Tests: `python -m pytest -q test_audit_daraz.py`.
 
 ---
 

@@ -198,7 +198,7 @@ def scan_raw(main, rec, cache, raw_dir, rec_dir, log=print):
 
 
 # ---------------------------------------------------------------- 2. data checks
-def data_checks(main, cache, raw_dir, problems) -> A.Audit:
+def data_checks(main, cache, raw_dir, problems, have_raw=True) -> A.Audit:
     au = A.Audit()
     runs = [dict(zip(("run_id", "started_at", "finished_at", "status", "bands_ok", "source"), r))
             for r in main.execute("SELECT run_id, started_at, finished_at, status, bands_ok, source "
@@ -246,8 +246,13 @@ def data_checks(main, cache, raw_dir, problems) -> A.Audit:
                          "WHERE status = 'ok'").fetchall()
     miss = [f"{r}/{cat}/{b}" for r, cat, b, _ in bands
             if str(main_raw_path(raw_dir, r, cat, b)) in problems]
-    au.record("raw file for every band", "each ok band has a readable raw file", "error", miss,
-              len(bands))
+    if have_raw:
+        au.record("raw file for every band", "each ok band has a readable raw file", "error", miss,
+                  len(bands))
+    else:
+        au.record("raw file for every band", "raw folder not on disk (study archived): not checked; the "
+                  "'raw = database' checks below read the cache that was built from the raw files",
+                  "info", [], len(bands))
     # a listing in two bands is kept once by both sides, so compare per (run, category) totals
     pairs = {(r, cat) for r, cat, _, _ in bands}
     db_rc = {(r, cat): n for r, cat, n in main.execute(
@@ -519,10 +524,16 @@ def run(main_db=DATA / "daraz.db", rec_db=DATA / "recovery.db", cache_db=DATA / 
     main = sqlite3.connect(f"file:{main_db}?mode=ro", uri=True)
     rec = sqlite3.connect(f"file:{rec_db}?mode=ro", uri=True) if Path(rec_db).exists() else None
     cache = sqlite3.connect(cache_db)
-    log("1/4 reading raw files ...")
-    problems = scan_raw(main, rec, cache, Path(raw_dir), Path(rec_dir), log)
+    have_raw = Path(raw_dir).exists()
+    if have_raw:
+        log("1/4 reading raw files ...")
+        problems = scan_raw(main, rec, cache, Path(raw_dir), Path(rec_dir), log)
+    else:
+        log("1/4 no raw folder: using the cache (audit.db) built earlier from the raw files")
+        cache.executescript(SCHEMA)
+        problems = {}
     log("2/4 data checks ...")
-    au = data_checks(main, cache, Path(raw_dir), problems)
+    au = data_checks(main, cache, Path(raw_dir), problems, have_raw)
     log("3/4 products ...")
     prod = load_readings(main, rec, cache)
     base = {}
