@@ -115,7 +115,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     rows, data = tool_split(), did_rows()
     for theme in THEMES:
-        (OUT / f"diff_by_category-{theme}.svg").write_text(diff_chart(theme, data), encoding="utf-8")
+        (OUT / f"peak_gap-{theme}.svg").write_text(diff_chart(theme, data), encoding="utf-8")
         (OUT / f"price_tool-{theme}.svg").write_text(tool_chart(theme, rows), encoding="utf-8")
     print("wrote", RES / "price_tool_split.csv", "and", len(THEMES) * 2, "charts in", OUT)
 

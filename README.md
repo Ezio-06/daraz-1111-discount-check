@@ -35,8 +35,8 @@ These are statements about **listed** prices on about 9,900 followed listings. R
 Each bar compares the same listings before the sale and at the peak, badge listings minus the others, per category.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/results/diff_by_category-dark.svg?v=2">
-  <img alt="Peak price change, badge listings minus others: small kitchen appliances -8.5%, oil and ghee -7.4%, face masks -5.9%, laptops -5.5%, sneakers -5.4%, earbuds -4.7%, refrigerators -4.6%, smart watches -4.6%, women's lawn -3.8%, smartphones -2.0%, all categories -5.0%." src="assets/results/diff_by_category-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results/peak_gap-dark.svg">
+  <img alt="Peak price change, badge listings minus others: small kitchen appliances -8.5%, oil and ghee -7.4%, face masks -5.9%, laptops -5.5%, sneakers -5.4%, earbuds -4.7%, refrigerators -4.6%, smart watches -4.6%, women's lawn -3.8%, smartphones -2.0%, all categories -5.0%." src="assets/results/peak_gap-light.svg" width="100%">
 </picture>
 
 | Category | Badge listings | Others | Peak vs before (badge minus others) | Pre-sale build-up (same measure) |
