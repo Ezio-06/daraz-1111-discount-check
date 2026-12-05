@@ -21,7 +21,7 @@
 <rect x="364.4" y="94.0" width="279.9" height="14" fill="#58a6ff" opacity="0.85"/>
 <line x1="329.2" y1="101.0" x2="400.7" y2="101.0" stroke="#e6edf3" stroke-width="1.4"/>
 <text x="726" y="105.0" font-size="11" fill="#9198a1">-7.4%</text>
-<text x="180" y="135.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">face-mask-&-packs</text>
+<text x="180" y="135.0" font-size="12" text-anchor="end" font-weight="400" fill="#e6edf3">face-mask-&amp;-packs</text>
 <rect x="419.1" y="124.0" width="225.2" height="14" fill="#58a6ff" opacity="0.85"/>
 <line x1="377.3" y1="131.0" x2="459.7" y2="131.0" stroke="#e6edf3" stroke-width="1.4"/>
 <text x="726" y="135.0" font-size="11" fill="#9198a1">-5.9%</text>

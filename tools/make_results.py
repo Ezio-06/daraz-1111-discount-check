@@ -4,6 +4,7 @@ Run from the repo root:  python tools/make_results.py
 Needs only the standard library.
 """
 import csv
+from html import escape
 from collections import defaultdict
 from pathlib import Path
 
@@ -77,7 +78,7 @@ def diff_chart(theme, data):
         y = top + i * row + row / 2
         col = c["bar2"] if k == "ALL" else c["bar"]
         s.append(f'<text x="{left - 10}" y="{y + 4:.1f}" font-size="12" text-anchor="end" '
-                 f'font-weight="{600 if k == "ALL" else 400}" fill="{c["text"]}">{k}</text>')
+                 f'font-weight="{600 if k == "ALL" else 400}" fill="{c["text"]}">{escape(k)}</text>')
         s.append(f'<rect x="{x(min(d, 0)):.1f}" y="{y - 7:.1f}" width="{abs(x(d) - x(0)):.1f}" height="14" fill="{col}" opacity="0.85"/>')
         s.append(f'<line x1="{x(l):.1f}" y1="{y:.1f}" x2="{x(h):.1f}" y2="{y:.1f}" stroke="{c["text"]}" stroke-width="1.4"/>')
         s.append(f'<text x="{W - right + 6}" y="{y + 4:.1f}" font-size="11" fill="{c["muted"]}">{d * 100:+.1f}%</text>')
@@ -100,7 +101,7 @@ def tool_chart(theme, rows):
         y = top + i * row + row / 2
         sh = r["share_cut_5pct"]
         label = {"-1": "-1 (no promotion tag)"}.get(r["tool"], r["tool"])
-        s.append(f'<text x="{left - 10}" y="{y - 2:.1f}" font-size="12" text-anchor="end" fill="{c["text"]}">{label}</text>')
+        s.append(f'<text x="{left - 10}" y="{y - 2:.1f}" font-size="12" text-anchor="end" fill="{c["text"]}">{escape(label)}</text>')
         s.append(f'<text x="{left - 10}" y="{y + 12:.1f}" font-size="10.5" text-anchor="end" fill="{c["muted"]}">'
                  f'({r["products"]:,} products, {r["mean_change"] * 100:+.1f}%)</text>')
         s.append(f'<rect x="{left}" y="{y - 9:.1f}" width="{x(1) - left:.1f}" height="18" fill="{c["grid"]}" opacity="0.5"/>')
